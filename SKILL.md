@@ -57,7 +57,7 @@ Kalenteria käytetään **kahteen suuntaan**: luetaan estävät päivät ja **ki
 
 **Mikä ESTÄÄ projektityön kirjauksen (kovat esteet):**
 - **Lomapäivät** (ja pyhät).
-- **Toisen EU-projektin** päivät — ei saa kirjata päällekkäin.
+- **Toisen EU-projektin** päivät — ei saa kirjata päällekkäin. Huom: pelkkä kalenterimerkintä (esim. toisen hankkeen tapahtuma) ei yksin estä, jos henkilö **ei tosiasiassa osallistunut / tehnyt sen projektin työtä** sinä päivänä — varmista henkilöltä ja kysy ennen kuin kirjaat.
 - Päivät jotka on **selkeästi merkitty koko päiväksi työtä** (esim. seminaari, messut, asiakaskäynti).
 
 **Mikä EI estä kirjausta:**
