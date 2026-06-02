@@ -43,7 +43,7 @@ Nämä eivät jousta — jokainen rikkomus on ineligible cost auditissa:
 ## Raportointipohjat
 
 - Hankkeilla on **omat raportointipohjansa — käytä niitä.**
-- **Green Deal -raportointipohja:** https://docs.google.com/spreadsheets/d/1DyTKaKtAmW-3bsaeJKoLlJ0eM6FZNfPIxfpEjZHecAg/edit?gid=498166729#gid=498166729 (käytettävissä myös omaan raportointiin).
+- **Green Deal -raportointipohja:** Google Sheets -linkki sisäisessä dokumentaatiossa (käytettävissä myös omaan raportointiin).
 
 ## Kalenterimerkinnät ja -vahvistus (Google Calendar)
 
@@ -57,8 +57,8 @@ Kalenteria käytetään **kahteen suuntaan**: luetaan estävät päivät ja **ki
 
 **Toisen henkilön htp:n kirjaaminen:**
 - Jos kirjaat **toisen henkilön** (ei oma) htp:itä, luo merkintä **omaan (Pekan) kalenteriisi** — älä suoraan hänen kalenteriinsa.
-- **Otsikon alkuun henkilön nimi**, esim. `Alisa SEiSC WP3.4 A3.4.1 1 htp`. (Omissa kirjauksissa nimeä ei tarvita.)
-- **Lisää kyseinen henkilö vieraaksi** ("add guest", esim. `alisa@3dbear.fi`), jolloin merkintä näkyy myös hänen kalenterissaan.
+- **Otsikon alkuun henkilön nimi**, esim. `Maija SEiSC WP3.4 A3.4.1 1 htp`. (Omissa kirjauksissa nimeä ei tarvita.)
+- **Lisää kyseinen henkilö vieraaksi** ("add guest", esim. `etunimi@yritys.fi`), jolloin merkintä näkyy myös hänen kalenterissaan.
 - **Tarkista ensin kyseisen henkilön kalenteri** ko. ajalta: ettei hän ollut **lomalla** eikä samalle päivälle ole merkitty **toista EU-projektia** (samat kovat esteet kuin yllä). Tämä vaatii että hänen kalenterinsa on jaettu sinulle (vähintään luku).
 
 **Mikä ESTÄÄ projektityön kirjauksen (kovat esteet):**
