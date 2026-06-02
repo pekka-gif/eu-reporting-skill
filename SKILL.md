@@ -55,6 +55,12 @@ Kalenteria käytetään **kahteen suuntaan**: luetaan estävät päivät ja **ki
 - **Otsikon muoto:** projektin nimi/lyhenne + WP-numero/aktiviteetti + htp, esim. `SEiSC WP2.2.1 0,5 htp` tai `SEiSC WP2.2.1 1 htp [aktiviteetin kuvaus]`. Käytä hankkeen vakiintunutta lyhennettä ja hakemuksen WP/aktiviteettinumerointia, ja merkitse päivän htp-määrä.
 - **ÄLÄ KOSKAAN poista mitään kalenterista.** Jos huomaat päällekkäisyyden tai virheen, **mainitse käyttäjälle ja kysy onko oikein** — älä poista tai muokkaa olemassa olevaa merkintää.
 
+**Toisen henkilön htp:n kirjaaminen:**
+- Jos kirjaat **toisen henkilön** (ei oma) htp:itä, luo merkintä **omaan (Pekan) kalenteriisi** — älä suoraan hänen kalenteriinsa.
+- **Otsikon alkuun henkilön nimi**, esim. `Alisa SEiSC WP3.4 A3.4.1 1 htp`. (Omissa kirjauksissa nimeä ei tarvita.)
+- **Lisää kyseinen henkilö vieraaksi** ("add guest", esim. `alisa@3dbear.fi`), jolloin merkintä näkyy myös hänen kalenterissaan.
+- **Tarkista ensin kyseisen henkilön kalenteri** ko. ajalta: ettei hän ollut **lomalla** eikä samalle päivälle ole merkitty **toista EU-projektia** (samat kovat esteet kuin yllä). Tämä vaatii että hänen kalenterinsa on jaettu sinulle (vähintään luku).
+
 **Mikä ESTÄÄ projektityön kirjauksen (kovat esteet):**
 - **Lomapäivät** (ja pyhät).
 - **Toisen EU-projektin** päivät — ei saa kirjata päällekkäin. Huom: pelkkä kalenterimerkintä (esim. toisen hankkeen tapahtuma) ei yksin estä, jos henkilö **ei tosiasiassa osallistunut / tehnyt sen projektin työtä** sinä päivänä — varmista henkilöltä ja kysy ennen kuin kirjaat.
